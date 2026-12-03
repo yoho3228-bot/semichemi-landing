@@ -58,15 +58,39 @@ ul.steps li{margin:6px 0}
 .cta-bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
 .cta-bar .btn{max-width:528px;margin:0 auto}
 .foot{font-size:12px;color:var(--sub);padding:24px 0}
+.shot{background:var(--card);border-radius:16px;padding:12px;margin-bottom:16px}
+.shot img{width:100%;height:240px;object-fit:contain}
+.pname{font-weight:800;font-size:18px;margin:0 0 4px}
+.pick{font-size:14px;font-weight:700;color:var(--accent);margin:0 0 10px}
+.shops{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shop{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:var(--fg);border:1.5px solid var(--line);border-radius:14px;padding:18px 8px 10px}
+.shop .flag{position:absolute;top:-9px;right:8px;background:var(--accent);color:var(--accent-fg);font-size:11px;font-weight:800;padding:1px 8px;border-radius:6px}
+.shop .sn{font-size:15px;font-weight:700}
+.shop b{font-size:21px;margin:2px 0}
+.shop .sd{font-size:12px;color:var(--sub);min-height:38px}
+.shop .go{display:block;width:100%;margin-top:8px;padding:9px 0;border-radius:10px;background:var(--card);font-size:14px;font-weight:800}
+.fine{font-size:12px;color:var(--sub);margin:8px 0 0}
+.bar2{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:528px;margin:0 auto}
+.bar2 .btn{font-size:15px;padding:14px 6px}
+.btn-alt{background:var(--card);color:var(--fg)}
 </style>
 </head>
 <body>
 <main>
   <div class="hero">
+    <div class="shot"><img src="img/hero.jpg" alt="세미케미 마스터 서피스 1L" width="900" height="1041"></div>
     <span class="tag" id="hero-tag">고압수만으로는 안 지워지는 때</span>
     <h1 id="hero-title">뿌리고 기다리면<br>찌든 때가 먼저 풀립니다</h1>
     <p class="lead" id="hero-lead">세미케미 마스터 서피스. pH 12.5 알칼리 프리워시 한 병으로 차체, 휠, 타이어, 실내까지.</p>
-    <img src="img/hero.jpg" alt="세미케미 마스터 서피스 1L" width="900" height="1041" onerror="this.outerHTML='&lt;div class=ph&gt;제품 사진 (img/hero.jpg)&lt;/div&gt;'">
+    <p class="pname">세미케미 마스터 서피스 알칼리 프리워시 1L</p>
+    <p class="pick">구매처를 선택하세요</p>
+    <div class="shops">
+      <a class="shop js-store" data-pid="13724389782" data-name="마스터 서피스 1L" href="https://mkt.shopping.naver.com/link/6abdf8b8a5d1ac7f91732179">
+        <span class="flag">무료배송</span><span class="sn">네이버</span><b>19,000원</b><span class="sd">스마트스토어 · 네이버페이</span><span class="go">네이버에서 보기</span></a>
+      <a class="shop js-coupang" href="https://www.coupang.com/vp/products/9699184542?vendorItemId=95941467402">
+        <span class="flag js-cp-flag">2,000원 쿠폰</span><span class="sn">쿠팡</span><b class="js-cp-price">21,000원</b><span class="sd js-cp-desc">쿠폰 적용가 · 12/31까지 · 무료배송</span><span class="go">쿠팡에서 보기</span></a>
+    </div>
+    <p class="fine">가격은 2026년 12월 기준이며, 최종 가격은 각 판매처 화면에서 확인해 주세요.</p>
   </div>
 
   <section>
@@ -107,16 +131,20 @@ ul.steps li{margin:6px 0}
   </section>
 
   <section>
-    <h2>스토어에서 보기</h2>
-    <a class="btn btn-main js-store" data-pid="13724389782" data-name="마스터 서피스 1L" href="https://smartstore.naver.com/pick_store/products/13724389782">1L 구매하러 가기</a>
-    <a class="btn btn-sub js-store" data-pid="13726076159" data-name="마스터 서피스 1L 3개 세트" href="https://smartstore.naver.com/pick_store/products/13726076159">3개 세트 보기</a>
-    <p class="note">무료배송 · 네이버페이 결제 · 네이버 스마트스토어에서 안전하게 구매합니다.</p>
+    <h2>구매처를 선택하세요</h2>
+    <div class="shops">
+      <a class="shop js-store" data-pid="13724389782" data-name="마스터 서피스 1L" href="https://mkt.shopping.naver.com/link/6abdf8b8a5d1ac7f91732179">
+        <span class="flag">무료배송</span><span class="sn">네이버</span><b>19,000원</b><span class="sd">스마트스토어 · 네이버페이</span><span class="go">네이버에서 보기</span></a>
+      <a class="shop js-coupang" href="https://www.coupang.com/vp/products/9699184542?vendorItemId=95941467402">
+        <span class="flag js-cp-flag">2,000원 쿠폰</span><span class="sn">쿠팡</span><b class="js-cp-price">21,000원</b><span class="sd js-cp-desc">쿠폰 적용가 · 12/31까지 · 무료배송</span><span class="go">쿠팡에서 보기</span></a>
+    </div>
+    <a class="btn btn-sub js-store" data-pid="13726076159" data-name="마스터 서피스 1L 3개 세트" href="https://smartstore.naver.com/pick_store/products/13726076159">3개 세트 보기 (네이버)</a>
   </section>
 
-  <p class="foot">세미케미 · 판매처 네이버 스마트스토어 pick_store</p>
+  <p class="foot">세미케미 · 판매처 네이버 스마트스토어 pick_store · 쿠팡</p>
 </main>
 
-<div class="cta-bar"><a class="btn btn-main js-store" data-pid="13724389782" data-name="마스터 서피스 1L" href="https://smartstore.naver.com/pick_store/products/13724389782">스토어에서 구매하기</a></div>
+<div class="cta-bar"><div class="bar2"><a class="btn btn-main js-store" data-pid="13724389782" data-name="마스터 서피스 1L" href="https://mkt.shopping.naver.com/link/6abdf8b8a5d1ac7f91732179">네이버에서 구매</a><a class="btn btn-alt js-coupang" href="https://www.coupang.com/vp/products/9699184542?vendorItemId=95941467402">쿠팡에서 구매</a></div></div>
 
 <script>
 (function(){
@@ -145,8 +173,11 @@ ul.steps li{margin:6px 0}
   };
   document.querySelectorAll('.js-store').forEach(function(a){
     var u = new URL(a.getAttribute('href'));
-    Object.keys(nt).forEach(function(k){ if(nt[k]) u.searchParams.set(k, nt[k]); });
-    a.href = u.toString();
+    // 네이버 마케팅 링크는 받은 주소 그대로 쓰고, 스마트스토어 직접 주소에만 유입 값을 붙인다
+    if (u.hostname === 'smartstore.naver.com') {
+      Object.keys(nt).forEach(function(k){ if(nt[k]) u.searchParams.set(k, nt[k]); });
+      a.href = u.toString();
+    }
     a.addEventListener('click', function(e){
       e.preventDefault();
       var go = a.href, done = false;
@@ -155,6 +186,21 @@ ul.steps li{margin:6px 0}
         fbq('track','InitiateCheckout',{content_ids:[a.dataset.pid],content_type:'product',content_name:a.dataset.name,currency:'KRW',num_items:1});
       } catch(err) {}
       setTimeout(leave, 400); // 픽셀 전송 시간을 잠깐 준다
+    });
+  });
+
+  // 쿠팡 쿠폰은 12/31 23:59(한국)에 끝난다
+  if (Date.now() > Date.parse('2026-12-31T23:59:00+09:00')) {
+    document.querySelectorAll('.js-cp-flag').forEach(function(e){ e.remove(); });
+    document.querySelectorAll('.js-cp-price').forEach(function(e){ e.textContent = '23,000원'; });
+    document.querySelectorAll('.js-cp-desc').forEach(function(e){ e.textContent = '무료배송'; });
+  }
+  // 쿠팡 이동은 스토어 이동(InitiateCheckout)과 섞지 않고 따로 센다
+  document.querySelectorAll('.js-coupang').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      try { fbq('trackCustom','CoupangClick'); } catch(err) {}
+      setTimeout(function(){ location.href = a.href; }, 400);
     });
   });
 
