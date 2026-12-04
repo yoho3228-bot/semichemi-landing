@@ -173,7 +173,11 @@ ul.steps li{margin:6px 0}
   };
   document.querySelectorAll('.js-store').forEach(function(a){
     var u = new URL(a.getAttribute('href'));
-    // 네이버 마케팅 링크는 받은 주소 그대로 쓰고, 스마트스토어 직접 주소에만 유입 값을 붙인다
+    // 광고 방문(nt_detail 있음)은 구매를 광고별로 세야 하므로 마케팅 링크 대신 스마트스토어 상품 주소를 쓴다
+    if (u.hostname === 'mkt.shopping.naver.com' && (q.get('nt_detail') || q.get('utm_content'))) {
+      u = new URL('https://smartstore.naver.com/pick_store/products/' + a.dataset.pid);
+    }
+    // 그 밖의 방문자는 마케팅 링크를 받은 주소 그대로 쓰고, 스마트스토어 직접 주소에만 유입 값을 붙인다
     if (u.hostname === 'smartstore.naver.com') {
       Object.keys(nt).forEach(function(k){ if(nt[k]) u.searchParams.set(k, nt[k]); });
       a.href = u.toString();
